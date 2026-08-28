@@ -1,0 +1,78 @@
+{
+  "model": "ensemble",
+  "eval_fold": 1,
+  "pool_source": "/ephemeral_nnunet/nnUNet_preprocessed/Dataset999_AutoPETVFinetune/splits_final.json: fold_1.val",
+  "checkpoints": {
+    "fold_0": "checkpoint_final.pth",
+    "fold_1": "checkpoint_final.pth"
+  },
+  "ensemble_split_bias_caveat": true,
+  "n_cases": 322,
+  "n_auc_cases": 218,
+  "n_excluded_undefined_dsc": 104,
+  "mean_auc_dice_raw": 3.3897902391251535,
+  "mean_auc_dmm_raw": 3.2159907528774836,
+  "normalized_score_0to1_convenience_metric_NOT_official": 0.6605780992002638,
+  "round_summaries": [
+    {
+      "round": 0,
+      "n_cases": 322,
+      "prep_s": 556.6375241279602,
+      "infer_s": 6410.881463289261,
+      "total_s": 6967.518987417221,
+      "batched_per_case_s": 21.638257724898203,
+      "official_dsc": 0.6294428006470818,
+      "official_dmm": 0.7021264530762688
+    },
+    {
+      "round": 1,
+      "n_cases": 322,
+      "prep_s": 646.991260766983,
+      "infer_s": 6395.799750804901,
+      "total_s": 7042.791011571884,
+      "batched_per_case_s": 21.872021775067964,
+      "official_dsc": 0.6656033239768413,
+      "official_dmm": 0.7027760502063662
+    },
+    {
+      "round": 2,
+      "n_cases": 322,
+      "prep_s": 697.3771691322327,
+      "infer_s": 6405.218871593475,
+      "total_s": 7102.596040725708,
+      "batched_per_case_s": 22.057751679272386,
+      "official_dsc": 0.6773299930665024,
+      "official_dmm": 0.7035550782795456
+    },
+    {
+      "round": 3,
+      "n_cases": 322,
+      "prep_s": 714.5010821819305,
+      "infer_s": 6393.841844320297,
+      "total_s": 7108.342926502228,
+      "batched_per_case_s": 22.075599150628037,
+      "official_dsc": 0.6896196838083531,
+      "official_dmm": 0.7072562358276644
+    },
+    {
+      "round": 4,
+      "n_cases": 322,
+      "prep_s": 733.467027425766,
+      "infer_s": 6391.450375556946,
+      "total_s": 7124.917402982712,
+      "batched_per_case_s": 22.127072680070533,
+      "official_dsc": 0.6951109646661978,
+      "official_dmm": 0.7079415429930894
+    },
+    {
+      "round": 5,
+      "n_cases": 322,
+      "prep_s": 746.4984495639801,
+      "infer_s": 6395.990588903427,
+      "total_s": 7142.489038467407,
+      "batched_per_case_s": 22.181642976606856,
+      "official_dsc": 0.6948097465674354,
+      "official_dmm": 0.7101934312780078
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use NoodlesV, please cite the accompanying AutoPET V method report."
+title: "NoodlesV: Learning from Corrections in Interactive Whole-Body PET/CT Segmentation"
+type: software
+authors:
+  - family-names: "Paramés-Estévez"
+    given-names: "Santiago"
+date-released: 2026-08-28
+license: MIT
+repository-code: "https://github.com/s-parames/NoodlesV"

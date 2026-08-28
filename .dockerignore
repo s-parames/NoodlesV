@@ -1,0 +1,12 @@
+.git
+.venv
+data
+external
+docs
+evaluation
+results
+src
+weights
+*.tar.gz
+**/__pycache__
+**/*.pyc

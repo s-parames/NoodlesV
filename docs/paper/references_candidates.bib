@@ -1,0 +1,116 @@
+% Candidate bibliography for the AutoPET V paper.
+% CONFIDENCE KEY (see 02_bibliography_candidates.md for full notes per entry):
+%   [VERIFIED-THIS-SESSION]  - title/authors/year/DOI fetched directly from the source
+%                              (arXiv abstract page, publisher page) and cross-checked, 2026-07-29
+%   [CARRIED-OVER]           - taken from research/03_petct_seg_sota.md's own earlier research pass;
+%                              arXiv ID given, but I did NOT independently re-fetch/re-verify it
+%                              this session. Check before trusting for the final paper.
+%   [VERIFY]                 - already flagged as unconfirmed in the source research doc itself.
+%
+% NOTE 2026-08-01: confidence-marker comments moved to sit BEFORE each @article{...} declaration
+% (not as the first line inside the entry's braces) -- BibTeX's parser does not reliably treat a
+% "%" line immediately after the opening brace as a comment for every entry shape; it was
+% mis-parsed as a missing field name for all 10 entries in an earlier version of this file, and
+% this move fixes that without changing any actual bibliographic data.
+
+% [VERIFIED-THIS-SESSION]
+@article{isensee2021nnunet,
+  author  = {Isensee, Fabian and Jaeger, Paul F. and Kohl, Simon A. A. and Petersen, Jens and Maier-Hein, Klaus H.},
+  title   = {nn{U}-{N}et: a self-configuring method for deep learning-based biomedical image segmentation},
+  journal = {Nature Methods},
+  year    = {2021},
+  volume  = {18},
+  number  = {2},
+  pages   = {203--211},
+  doi     = {10.1038/s41592-020-01008-z}
+}
+
+% Official AutoPET V baseline repository, revision audited 2026-08-27.
+@misc{autopetvbaseline2026,
+  author       = {{MIDAS.lab}},
+  title        = {{autoPET V} nn{U}-{N}et Baseline},
+  year         = {2026},
+  howpublished = {\url{https://github.com/lab-midas/autoPETV}},
+  note         = {Accessed 27 August 2026, revision 4a2026866bfacc812492cfc7e6a8c54ac3c4f703}
+}
+
+% Official challenge description and ranking procedure, accessed 2026-08-27.
+@misc{autopetvchallenge2026,
+  author       = {{autoPET V Organizers}},
+  title        = {{autoPET V}: The Human--{AI} Frontier},
+  year         = {2026},
+  howpublished = {\url{https://www.autopet.org/autopetv.html}},
+  note         = {Accessed 27 August 2026}
+}
+
+% Official dataset record. The record is v3; the retained training archive is the listed v2 ZIP.
+@misc{autopetvdataset2026,
+  author       = {Gatidis, Sergios and K{\"u}stner, Thomas and Ingrisch, Michael and others},
+  title        = {{PSMA-FDG-PET-CT-Lesions}},
+  year         = {2026},
+  howpublished = {FDAT Data Repository},
+  doi          = {10.57754/FDAT.rdkqd-wdh87},
+  note         = {Version 3 record; training used the listed v2 archive. Accessed 27 August 2026}
+}
+
+% [VERIFIED-THIS-SESSION]
+@article{wasserthal2023totalsegmentator,
+  author  = {Wasserthal, Jakob and Breit, Hanns-Christian and Meyer, Manfred T. and Pradella, Maurice and Hinck, Daniel and Sauter, Alexander W. and Heye, Tobias and Boll, Daniel T. and Cyriac, Joshy and Yang, Shan and Bach, Michael and Segeroth, Martin},
+  title   = {{T}otal{S}egmentator: Robust Segmentation of 104 Anatomic Structures in {CT} Images},
+  journal = {Radiology: Artificial Intelligence},
+  year    = {2023},
+  volume  = {5},
+  number  = {5},
+  pages   = {e230024},
+  doi     = {10.1148/ryai.230024}
+}
+
+% [VERIFIED-THIS-SESSION] -- organ supervision + tracer-ID classifier, AutoPET III
+@article{kalisch2024autopetiii,
+  author  = {Kalisch, Hamza and H{\"o}rst, Fabian and Herrmann, Ken and Kleesiek, Jens and Seibold, Constantin},
+  title   = {{A}uto{PET} {III} challenge: {I}ncorporating anatomical knowledge into nn{UNet} for lesion segmentation in {PET/CT}},
+  journal = {arXiv preprint arXiv:2409.12155},
+  year    = {2024}
+}
+
+% [VERIFIED-THIS-SESSION] -- organ supervision as multi-task, DKFZ/Isensee lineage.
+% NOTE: verified this paper does NOT itself state the 2:1 PSMA Dice:CE ratio (checked directly,
+% 2026-07-29) -- do not attribute that specific number to this paper. See huang2025autopetiv below.
+@article{rokuss2024fdgtopsma,
+  author  = {Rokuss, Maximilian and Kovacs, Balint and Kirchhoff, Yannick and Xiao, Shuhan and Ulrich, Constantin and Maier-Hein, Klaus H. and Isensee, Fabian},
+  title   = {From {FDG} to {PSMA}: A Hitchhiker's Guide to Multitracer, Multicenter Lesion Segmentation in {PET/CT} Imaging},
+  journal = {arXiv preprint arXiv:2409.09478},
+  year    = {2024}
+}
+
+% [VERIFIED-THIS-SESSION] -- THIS is the paper with the 2:1 PSMA Dice:CE weighting detail
+% (confirmed via research/03_petct_seg_sota.md's own analysis, cross-checked title/authors/date
+% against arXiv directly). This is the AutoPET IV baseline/challenge paper itself.
+@article{huang2025autopetiv,
+  author  = {Huang, Junwei and Hao, Yingqi and Luo, Yitong and Wang, Ziyu and Liu, Mingxuan and Chen, Yifei and Wang, Yuanhan and Xiang, Lei and Tian, Qiyuan},
+  title   = {auto{PET} {IV} challenge: {I}ncorporating organ supervision and human guidance for lesion segmentation in {PET/CT}},
+  journal = {arXiv preprint arXiv:2509.02402},
+  year    = {2025}
+}
+
+% [VERIFIED-THIS-SESSION] -- EDT vs Gaussian click-encoding finding, same DKFZ/Isensee lineage
+% (LesionLocator), directly relevant if EDT encoding is discussed as future work.
+@article{rokuss2025promptable,
+  author  = {Rokuss, Maximilian and Kirchhoff, Yannick and Isensee, Fabian and Maier-Hein, Klaus H.},
+  title   = {Towards Interactive Lesion Segmentation in Whole-Body {PET/CT} with Promptable Models},
+  journal = {arXiv preprint arXiv:2508.21680},
+  year    = {2025},
+  doi     = {10.48550/arXiv.2508.21680}
+}
+
+% Human inter-observer context; verified against PubMed PMID 37059891 and publisher DOI.
+@article{blancdurand2023lymphoma,
+  author  = {Constantino, Cl{\'a}udia S. and Leoc{\'a}dio, S{\'o}nia and Oliveira, Francisco P. M. and Silva, Mariana and Oliveira, Carla and Castanheira, Joana C. and Silva, {\^A}ngelo and Vaz, Sofia and Teixeira, Ricardo and Neves, Manuel and L{\'u}cio, Paulo and Jo{\~a}o, Cristina and Costa, Durval C.},
+  title   = {Evaluation of Semiautomatic and Deep Learning-Based Fully Automatic Segmentation Methods on [$^{18}$F]{FDG} {PET/CT} Images from Patients with Lymphoma: Influence on Tumor Characterization},
+  journal = {Journal of Digital Imaging},
+  year    = {2023},
+  volume  = {36},
+  number  = {4},
+  pages   = {1864--1876},
+  doi     = {10.1007/s10278-023-00823-y}
+}

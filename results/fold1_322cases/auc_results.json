@@ -1,0 +1,874 @@
+{
+  "fdg_01682f60c3_03-11-2002-NA-PET-CT Ganzkoerper  primaer mit KM-03431": {
+    "auc_dice": 2.5616244521413476,
+    "auc_dmm": 0.6904761904761905
+  },
+  "fdg_0223010e46_09-04-2003-NA-PET-CT Ganzkoerper  primaer mit KM-25360": {
+    "auc_dice": 0.0,
+    "auc_dmm": 0.0
+  },
+  "fdg_08212d7f6c_09-11-2003-NA-PET-CT Ganzkoerper  primaer mit KM-65721": {
+    "auc_dice": 4.132023536306426,
+    "auc_dmm": 4.0
+  },
+  "fdg_099b3fd402_01-03-2003-NA-PET-CT Ganzkoerper nativ-84728": {
+    "auc_dice": 0.0,
+    "auc_dmm": 0.0
+  },
+  "fdg_09ee00bdc6_09-30-2005-NA-PET-CT Ganzkoerper  primaer mit KM-22800": {
+    "auc_dice": 3.262819494025632,
+    "auc_dmm": 2.9050000000000007
+  },
+  "fdg_0e2034240b_01-31-2003-NA-PET-CT Ganzkoerper  primaer mit KM-08517": {
+    "auc_dice": 3.9097726745422663,
+    "auc_dmm": 2.5
+  },
+  "fdg_119165872d_02-12-2005-NA-PET-CT Ganzkoerper  primaer mit KM-05102": {
+    "auc_dice": 3.7289105097646598,
+    "auc_dmm": 4.049019607843137
+  },
+  "fdg_11e258cc1f_03-06-2003-NA-PET-CT Ganzkoerper  primaer mit KM-87979": {
+    "auc_dice": 3.7474589641758476,
+    "auc_dmm": 0.2045068027210884
+  },
+  "fdg_1285b86bea_02-24-2006-NA-PET-CT Ganzkoerper  primaer mit KM-49419": {
+    "auc_dice": 3.5273618165759983,
+    "auc_dmm": 3.705292604908583
+  },
+  "fdg_13b40a817b_02-18-2001-NA-PET-CT Ganzkoerper  primaer mit KM-46202": {
+    "auc_dice": 2.17864787412288,
+    "auc_dmm": 2.91005291005291
+  },
+  "fdg_13d0984c93_09-08-2003-NA-PET-CT Ganzkoerper  primaer mit KM-48750": {
+    "auc_dice": 4.435788583504323,
+    "auc_dmm": 1.4107142857142856
+  },
+  "fdg_13f476b02b_11-19-2001-NA-PET-CT Ganzkoerper  primaer mit KM-03903": {
+    "auc_dice": 4.491364213645412,
+    "auc_dmm": 4.1000000000000005
+  },
+  "fdg_1472967bef_12-21-2002-NA-PET-CT Ganzkoerper  primaer mit KM-48645": {
+    "auc_dice": 3.873792004547992,
+    "auc_dmm": 3.8095238095238093
+  },
+  "fdg_14f931f634_06-09-2005-NA-PET-CT Ganzkoerper  primaer mit KM-87681": {
+    "auc_dice": 2.872184678507174,
+    "auc_dmm": 1.4612745098039217
+  },
+  "fdg_15a205ffcc_08-19-2005-NA-PET-CT Ganzkoerper  primaer mit KM-93089": {
+    "auc_dice": 2.997531893434788,
+    "auc_dmm": 2.975145137880987
+  },
+  "fdg_18e8b02af3_08-14-2005-NA-PET-CT Ganzkoerper nativ-69934": {
+    "auc_dice": 4.674540976816475,
+    "auc_dmm": 5.0
+  },
+  "fdg_1a1712f7d0_02-14-2005-NA-PET-CT Ganzkoerper  primaer mit KM-78148": {
+    "auc_dice": 0.0,
+    "auc_dmm": 0.0
+  },
+  "fdg_1a1712f7d0_02-16-2007-NA-PET-CT Ganzkoerper  primaer mit KM-50630": {
+    "auc_dice": 4.378855695637149,
+    "auc_dmm": 5.0
+  },
+  "fdg_1a1712f7d0_07-05-2001-NA-PET-CT Ganzkoerper  primaer mit KM-51804": {
+    "auc_dice": 3.8085116391105482,
+    "auc_dmm": 2.2222222222222223
+  },
+  "fdg_1b199d094d_03-16-2002-NA-PET-CT Ganzkoerper  primaer mit KM-32644": {
+    "auc_dice": 0.0,
+    "auc_dmm": 0.0
+  },
+  "fdg_1b1bdfc35b_10-29-2000-NA-PET-CT Ganzkoerper  primaer mit KM-59300": {
+    "auc_dice": 4.1071948644097205,
+    "auc_dmm": 3.4347368421052633
+  },
+  "fdg_2202a936e0_05-31-2002-NA-PET-CT Ganzkoerper  primaer mit KM-73351": {
+    "auc_dice": 4.297804764872375,
+    "auc_dmm": 3.450727042832306
+  },
+  "fdg_23ed525e82_08-01-2003-NA-PET-CT Ganzkoerper  primaer mit KM-24219": {
+    "auc_dice": 0.28507626511787204,
+    "auc_dmm": 1.3035714285714286
+  },
+  "fdg_249dd35d0c_05-20-2005-NA-PET-CT Ganzkoerper  primaer mit KM-75049": {
+    "auc_dice": 3.289648514510089,
+    "auc_dmm": 1.7865612648221345
+  },
+  "fdg_2a6f4f0753_07-31-2003-NA-PET-CT Ganzkoerper  primaer mit KM-21938": {
+    "auc_dice": 0.44554455445544555,
+    "auc_dmm": 0.5
+  },
+  "fdg_2b60c8135a_12-09-2005-NA-PET-CT Ganzkoerper  primaer mit KM-49696": {
+    "auc_dice": 4.264252411003367,
+    "auc_dmm": 3.2437694704049846
+  },
+  "fdg_321bba14bc_03-07-2002-NA-PET-CT Ganzkoerper  primaer mit KM-18724": {
+    "auc_dice": 0.7670971762596376,
+    "auc_dmm": 1.1111111111111112
+  },
+  "fdg_323cc5aff8_11-09-2001-NA-Unspecified CT ABDOMEN-48314": {
+    "auc_dice": 4.157199298132793,
+    "auc_dmm": 2.1677613574165298
+  },
+  "fdg_32aa845af1_01-26-2007-NA-PET-CT Ganzkoerper  primaer mit KM-03437": {
+    "auc_dice": 3.15559046550808,
+    "auc_dmm": 3.1047619047619044
+  },
+  "fdg_32aa845af1_06-15-2007-NA-PET-CT Ganzkoerper  primaer mit KM-95846": {
+    "auc_dice": 4.408687318789113,
+    "auc_dmm": 4.1137096774193544
+  },
+  "fdg_350e91119a_10-23-2005-NA-PET-CT Ganzkoerper  primaer mit KM-47863": {
+    "auc_dice": 3.518678330054687,
+    "auc_dmm": 2.041871921182266
+  },
+  "fdg_3ba0277c0c_04-26-2007-NA-PET-CT Ganzkoerper  primaer mit KM-46623": {
+    "auc_dice": 2.370342522974102,
+    "auc_dmm": 3.5
+  },
+  "fdg_4250de48c8_02-12-2001-NA-PET-CT Ganzkoerper  primaer mit KM-84118": {
+    "auc_dice": 4.291994993474173,
+    "auc_dmm": 2.7010869565217392
+  },
+  "fdg_442a09f90e_03-16-2002-NA-PET-CT Ganzkoerper  primaer mit KM-24290": {
+    "auc_dice": 3.2374233343343066,
+    "auc_dmm": 2.6499999999999995
+  },
+  "fdg_46ee4ddd68_03-19-2007-NA-PET-CT Ganzkoerper  primaer mit KM-86763": {
+    "auc_dice": 4.043797905793462,
+    "auc_dmm": 4.444444444444445
+  },
+  "fdg_510fb36781_02-06-2003-NA-PET-CT Ganzkoerper  primaer mit KM-07563": {
+    "auc_dice": 4.557016501495381,
+    "auc_dmm": 2.0
+  },
+  "fdg_53a0610615_07-14-2001-NA-PET-CT Ganzkoerper  primaer mit KM-95772": {
+    "auc_dice": 3.8297284829122007,
+    "auc_dmm": 2.6333333333333333
+  },
+  "fdg_544676de40_07-03-2005-NA-PET-CT Ganzkoerper  primaer mit KM-95400": {
+    "auc_dice": 4.289117065428577,
+    "auc_dmm": 3.1944444444444446
+  },
+  "fdg_5ac322455f_05-26-2003-NA-PET-CT Ganzkoerper  primaer mit KM-53199": {
+    "auc_dice": 4.421879215400661,
+    "auc_dmm": 1.7647058823529413
+  },
+  "fdg_5e8b013935_12-16-2001-NA-PET-CT Ganzkoerper  primaer mit KM-57206": {
+    "auc_dice": 2.2038507217592396,
+    "auc_dmm": 2.0
+  },
+  "fdg_605369e88d_09-15-2002-NA-PET-CT Ganzkoerper  primaer mit KM-20636": {
+    "auc_dice": 4.035002046707273,
+    "auc_dmm": 4.705882352941177
+  },
+  "fdg_65bd1a4c38_09-30-2005-NA-PET-CT Ganzkoerper  primaer mit KM-59426": {
+    "auc_dice": 3.900227967149549,
+    "auc_dmm": 1.935483870967742
+  },
+  "fdg_6c660140ca_08-06-2006-NA-PET-CT Ganzkoerper  primaer mit KM-39365": {
+    "auc_dice": 3.7228863644292227,
+    "auc_dmm": 3.9166666666666665
+  },
+  "fdg_6d62e15c29_02-23-2007-NA-PET-CT Ganzkoerper  primaer mit KM-49711": {
+    "auc_dice": 0.35608994304380154,
+    "auc_dmm": 1.5714285714285714
+  },
+  "fdg_6d6a193655_11-17-2002-NA-PET-CT Ganzkoerper  primaer mit KM-45963": {
+    "auc_dice": 4.307733655883262,
+    "auc_dmm": 3.1333333333333333
+  },
+  "fdg_7094acd4c0_08-23-2001-NA-PET-CT Ganzkoerper  primaer mit KM-28070": {
+    "auc_dice": 2.411859028840161,
+    "auc_dmm": 2.0
+  },
+  "fdg_76ebd5c736_12-29-2005-NA-PET-CT Ganzkoerper  primaer mit KM-09310": {
+    "auc_dice": 3.077469478357381,
+    "auc_dmm": 2.8
+  },
+  "fdg_7f2a604e03_05-05-2002-NA-PET-CT Ganzkoerper  primaer mit KM-38994": {
+    "auc_dice": 2.816704525738351,
+    "auc_dmm": 2.482531311799604
+  },
+  "fdg_802f19931c_06-30-2002-NA-PET-CT Ganzkoerper  primaer mit KM-43581": {
+    "auc_dice": 3.810798162093816,
+    "auc_dmm": 5.0
+  },
+  "fdg_86e54ea60a_03-18-2002-NA-PET-CT Ganzkoerper  primaer mit KM-34788": {
+    "auc_dice": 4.511766783272736,
+    "auc_dmm": 2.583838383838384
+  },
+  "fdg_8de6953d23_01-19-2001-NA-PET-CT Ganzkoerper  primaer mit KM-85501": {
+    "auc_dice": 4.100757738871291,
+    "auc_dmm": 0.7967032967032966
+  },
+  "fdg_92c5c944a5_07-15-2002-NA-PET-CT Ganzkoerper  primaer mit KM-02737": {
+    "auc_dice": 3.2182325767851943,
+    "auc_dmm": 2.767033492822967
+  },
+  "fdg_94986389d4_11-11-2002-NA-PET-CT Ganzkoerper  primaer mit KM-46343": {
+    "auc_dice": 2.9609884014069894,
+    "auc_dmm": 2.397058823529412
+  },
+  "fdg_9521502dbb_05-17-2007-NA-PET-CT Ganzkoerper  primaer mit KM-42207": {
+    "auc_dice": 3.6633452860732643,
+    "auc_dmm": 2.727272727272727
+  },
+  "fdg_978c395243_01-13-2005-NA-PET-CT Ganzkoerper  primaer mit KM-90116": {
+    "auc_dice": 4.430134006937356,
+    "auc_dmm": 5.0
+  },
+  "fdg_983a76fd43_11-01-2001-NA-PET-CT Ganzkoerper  primaer mit KM-70379": {
+    "auc_dice": 3.9444631702727335,
+    "auc_dmm": 3.9267015706806285
+  },
+  "fdg_9afd440677_03-17-2003-NA-PET-CT Ganzkoerper  primaer mit KM-70730": {
+    "auc_dice": 3.9487639554912226,
+    "auc_dmm": 2.4404761904761907
+  },
+  "fdg_9b982e72cb_09-15-2001-NA-Unspecified CT ABDOMEN-89934": {
+    "auc_dice": 4.167507992245323,
+    "auc_dmm": 4.01025641025641
+  },
+  "fdg_9d6699f215_06-16-2003-NA-PET-CT Ganzkoerper  primaer mit KM-75688": {
+    "auc_dice": 3.980077324916286,
+    "auc_dmm": 3.9333333333333336
+  },
+  "fdg_a471649d35_05-06-2002-NA-PET-CT Ganzkoerper  primaer mit KM-07385": {
+    "auc_dice": 1.4828659475131172,
+    "auc_dmm": 3.418010752688171
+  },
+  "fdg_a86b2dc6ce_10-14-2002-NA-PET-CT Ganzkoerper  primaer mit KM-74189": {
+    "auc_dice": 0.29525128483890156,
+    "auc_dmm": 2.0747474747474746
+  },
+  "fdg_ad7c6a4a58_03-28-2003-NA-Unspecified CT ABDOMEN-00777": {
+    "auc_dice": 2.7335217945841963,
+    "auc_dmm": 3.0399828399828404
+  },
+  "fdg_b1aa7ce13e_03-09-2003-NA-PET-CT Ganzkoerper  primaer mit KM-97882": {
+    "auc_dice": 4.18700908529609,
+    "auc_dmm": 5.0
+  },
+  "fdg_b327726c24_08-27-2000-NA-PET-CT Ganzkoerper  primaer mit KM-56109": {
+    "auc_dice": 3.8951621912094785,
+    "auc_dmm": 2.985739750445633
+  },
+  "fdg_b509ace2a2_05-27-2002-NA-PET-CT Ganzkoerper  primaer mit KM-84477": {
+    "auc_dice": 4.345563071546071,
+    "auc_dmm": 3.415820029027576
+  },
+  "fdg_b510436d83_11-10-2002-NA-PET-CT Ganzkoerper  primaer mit KM-03941": {
+    "auc_dice": 2.8209849613238522,
+    "auc_dmm": 2.183333333333333
+  },
+  "fdg_b6a3c72db6_07-13-2002-NA-PET-CT Ganzkoerper  primaer mit KM-50469": {
+    "auc_dice": 2.412635071559451,
+    "auc_dmm": 3.666666666666666
+  },
+  "fdg_b899150306_08-11-2002-NA-PET-CT Ganzkoerper  primaer mit KM-26543": {
+    "auc_dice": 3.5802019110027534,
+    "auc_dmm": 2.5
+  },
+  "fdg_bc80d06f97_02-18-2002-NA-PET-CT Ganzkoerper  primaer mit KM-82151": {
+    "auc_dice": 3.4032970954754163,
+    "auc_dmm": 3.251315789473684
+  },
+  "fdg_c3cc732d95_07-21-2005-NA-PET-CT Ganzkoerper  primaer mit KM-95170": {
+    "auc_dice": 3.5257375899663606,
+    "auc_dmm": 3.101449275362319
+  },
+  "fdg_c58477f3b4_12-07-2002-NA-PET-CT Ganzkoerper  primaer mit KM-71683": {
+    "auc_dice": 1.8992313586775982,
+    "auc_dmm": 2.0142857142857142
+  },
+  "fdg_c73c2685c0_02-01-2001-NA-PET-CT Ganzkoerper  primaer mit KM-03331": {
+    "auc_dice": 3.092767385962646,
+    "auc_dmm": 2.0
+  },
+  "fdg_ca47fe5e7d_09-01-2003-NA-PET-CT Ganzkoerper  primaer mit KM-30672": {
+    "auc_dice": 4.371014760086657,
+    "auc_dmm": 2.2252747252747254
+  },
+  "fdg_ca89066e44_08-11-2005-NA-PET-CT Ganzkoerper  primaer mit KM-64009": {
+    "auc_dice": 3.7833489061780976,
+    "auc_dmm": 2.5227272727272725
+  },
+  "fdg_cab58c1fee_03-19-2007-NA-PET-CT Ganzkoerper  primaer mit KM-35336": {
+    "auc_dice": 3.442056261159725,
+    "auc_dmm": 2.033333333333333
+  },
+  "fdg_cd2ef932b5_04-27-2003-NA-PET-CT Ganzkoerper  primaer mit KM-12737": {
+    "auc_dice": 4.419002125160748,
+    "auc_dmm": 1.4285714285714284
+  },
+  "fdg_d206b891ee_10-27-2005-NA-PET-CT Ganzkoerper  primaer mit KM-03873": {
+    "auc_dice": 3.0977624586598327,
+    "auc_dmm": 1.5618841254733602
+  },
+  "fdg_d31c9ebd93_07-21-2003-NA-PET-CT Ganzkoerper  primaer mit KM-37139": {
+    "auc_dice": 4.176784661699299,
+    "auc_dmm": 1.136752136752137
+  },
+  "fdg_d63f6162a6_07-08-2005-NA-PET-CT Ganzkoerper  primaer mit KM-80353": {
+    "auc_dice": 4.037888875004144,
+    "auc_dmm": 3.3899204244031838
+  },
+  "fdg_d69eabbb20_02-01-2001-NA-PET-CT Ganzkoerper  primaer mit KM-78093": {
+    "auc_dice": 2.9101887002335047,
+    "auc_dmm": 0.4182669504408635
+  },
+  "fdg_d7ca3d4aaa_07-05-2003-NA-PET-CT Ganzkoerper nativ-84250": {
+    "auc_dice": 0.9903677600072287,
+    "auc_dmm": 0.65
+  },
+  "fdg_d8d9e52cd5_07-04-2004-NA-PET-CT Ganzkoerper  primaer mit KM-31141": {
+    "auc_dice": 3.9226186777795498,
+    "auc_dmm": 3.935441370223979
+  },
+  "fdg_db3daf78d2_10-30-2000-NA-PET-CT Ganzkoerper  primaer mit KM-67998": {
+    "auc_dice": 4.3305539116252305,
+    "auc_dmm": 4.374269005847953
+  },
+  "fdg_dd975744e7_09-23-2001-NA-PET-CT Ganzkoerper nativ u. mit KM-63221": {
+    "auc_dice": 4.147222071057197,
+    "auc_dmm": 3.088235294117647
+  },
+  "fdg_e03b96666f_05-17-2001-NA-PET-CT Ganzkoerper  primaer mit KM-34716": {
+    "auc_dice": 2.5696125141670834,
+    "auc_dmm": 2.853987836036972
+  },
+  "fdg_e1a4145b63_03-05-2006-NA-PET-CT Ganzkoerper  primaer mit KM-08969": {
+    "auc_dice": 4.714578622545403,
+    "auc_dmm": 5.0
+  },
+  "fdg_e252be4334_07-09-2004-NA-PET-CT Ganzkoerper  primaer mit KM-45425": {
+    "auc_dice": 2.5108456521669296,
+    "auc_dmm": 1.2178822658274713
+  },
+  "fdg_e44480b9b8_05-26-2002-NA-PET-CT Ganzkoerper  primaer mit KM-00331": {
+    "auc_dice": 3.1029926679387985,
+    "auc_dmm": 1.7713008575077542
+  },
+  "fdg_e77c5fca12_10-28-2002-NA-PET-CT Ganzkoerper  primaer mit KM-85839": {
+    "auc_dice": 3.757522575969325,
+    "auc_dmm": 2.5
+  },
+  "fdg_e79291780d_05-14-2007-NA-PET-CT Ganzkoerper  primaer mit KM-72066": {
+    "auc_dice": 2.8665068919265706,
+    "auc_dmm": 4.416666666666666
+  },
+  "fdg_ea051a3e6c_10-22-2004-NA-PET-CT Ganzkoerper  primaer mit KM-19249": {
+    "auc_dice": 3.8925590677118893,
+    "auc_dmm": 3.172719841718147
+  },
+  "fdg_ea6c621616_08-08-2005-NA-PET-CT Ganzkoerper  primaer mit KM-54129": {
+    "auc_dice": 3.434727219278324,
+    "auc_dmm": 2.583333333333333
+  },
+  "fdg_efd619ecbf_02-23-2003-NA-PET-CT Ganzkoerper  primaer mit KM-27081": {
+    "auc_dice": 4.011653375211522,
+    "auc_dmm": 1.7647058823529413
+  },
+  "fdg_f11f3d3692_10-24-2003-NA-PET-CT Ganzkoerper  primaer mit KM-24052": {
+    "auc_dice": 3.838718419856926,
+    "auc_dmm": 3.5356134371957157
+  },
+  "fdg_f24f3ce1da_09-14-2001-NA-PET-CT Ganzkoerper  primaer mit KM-27130": {
+    "auc_dice": 4.42048736887495,
+    "auc_dmm": 3.125
+  },
+  "fdg_f2f28337ba_05-03-2001-NA-PET-CT Ganzkoerper  primaer mit KM-27577": {
+    "auc_dice": 2.928506201917874,
+    "auc_dmm": 2.6785714285714284
+  },
+  "fdg_f5c9b0de6c_04-02-2004-NA-PET-CT Ganzkoerper  primaer mit KM-04984": {
+    "auc_dice": 3.7835943332077653,
+    "auc_dmm": 3.668029739776952
+  },
+  "fdg_f637b5930b_07-27-2003-NA-PET-CT Ganzkoerper nativ u. mit KM-06338": {
+    "auc_dice": 1.1216492325328522,
+    "auc_dmm": 0.7619047619047619
+  },
+  "fdg_f7067b7bbb_05-26-2001-NA-PET-CT Ganzkoerper  primaer mit KM-25597": {
+    "auc_dice": 3.745948993413247,
+    "auc_dmm": 1.8181818181818183
+  },
+  "fdg_f9c4d4f9ab_03-22-2007-NA-PET-CT Ganzkoerper nativ-27135": {
+    "auc_dice": 4.194949887971665,
+    "auc_dmm": 3.333333333333333
+  },
+  "fdg_fbd907a179_10-04-2003-NA-PET-CT Ganzkoerper  primaer mit KM-52084": {
+    "auc_dice": 0.8745777187952299,
+    "auc_dmm": 0.2975757575757576
+  },
+  "fdg_fde79b6aa9_05-09-2005-NA-PET-CT Ganzkoerper  primaer mit KM-13154": {
+    "auc_dice": 4.479696555347607,
+    "auc_dmm": 1.6666666666666665
+  },
+  "fdg_fe705ea1cc_12-29-2002-NA-Unspecified CT ABDOMEN-93772": {
+    "auc_dice": 3.5414970556643124,
+    "auc_dmm": 2.67687408133268
+  },
+  "psma_01a52e26ce5b5e26_2016-11-21": {
+    "auc_dice": 4.0367402338428215,
+    "auc_dmm": 4.511281337047354
+  },
+  "psma_02826eb561d6e0c7_2016-11-04": {
+    "auc_dice": 3.8901488739981294,
+    "auc_dmm": 4.5
+  },
+  "psma_079f4e7df73c0f0a_2020-01-18": {
+    "auc_dice": 0.30413761229100256,
+    "auc_dmm": 3.75
+  },
+  "psma_08a881912350c103_2014-09-27": {
+    "auc_dice": 4.164988221747418,
+    "auc_dmm": 2.642857142857143
+  },
+  "psma_0934d8468a1c7624_2021-01-11": {
+    "auc_dice": 2.595191126075168,
+    "auc_dmm": 2.1223804980230128
+  },
+  "psma_0bf6ac34fa0c97c0_2016-12-23": {
+    "auc_dice": 4.0111259380988935,
+    "auc_dmm": 4.266666666666667
+  },
+  "psma_0bf6ac34fa0c97c0_2017-07-07": {
+    "auc_dice": 3.4551963400910024,
+    "auc_dmm": 3.6380786785481414
+  },
+  "psma_0d3b8a9b27c9e89e_2018-03-19": {
+    "auc_dice": 3.8328566232821553,
+    "auc_dmm": 5.0
+  },
+  "psma_18f866bfa3d793d4_2016-08-01": {
+    "auc_dice": 4.534460896729472,
+    "auc_dmm": 4.285714285714286
+  },
+  "psma_19eed20451e33bc1_2020-02-10": {
+    "auc_dice": 3.5683944200957227,
+    "auc_dmm": 3.4886549200077646
+  },
+  "psma_1a8fc8ad6603d01f_2020-03-07": {
+    "auc_dice": 4.02798256167264,
+    "auc_dmm": 4.833333333333333
+  },
+  "psma_206e0f3bf8cb8ed3_2018-03-09": {
+    "auc_dice": 2.3363161979902496,
+    "auc_dmm": 2.159340659340659
+  },
+  "psma_206e0f3bf8cb8ed3_2019-04-19": {
+    "auc_dice": 3.912933082783123,
+    "auc_dmm": 3.2499999999999996
+  },
+  "psma_209536ec8c0b1d5e_2019-11-04": {
+    "auc_dice": 2.853378111841767,
+    "auc_dmm": 3.133333333333333
+  },
+  "psma_24f62f21c04402ec_2014-11-23": {
+    "auc_dice": 0.46740939993641933,
+    "auc_dmm": 2.5925925925925926
+  },
+  "psma_24f62f21c04402ec_2015-04-26": {
+    "auc_dice": 1.3294369213357329,
+    "auc_dmm": 3.488372093023256
+  },
+  "psma_28b47ab366f7ec9d_2016-04-04": {
+    "auc_dice": 1.9175552222017458,
+    "auc_dmm": 2.0833333333333335
+  },
+  "psma_2d05f0b0476364c0_2021-09-11": {
+    "auc_dice": 3.963064853534834,
+    "auc_dmm": 4.45945945945946
+  },
+  "psma_2ebe8e333bdbc130_2016-10-23": {
+    "auc_dice": 3.996235623859161,
+    "auc_dmm": 5.0
+  },
+  "psma_2fe466a567a7eab3_2015-06-21": {
+    "auc_dice": 3.5801145247480637,
+    "auc_dmm": 3.596955491877933
+  },
+  "psma_30fbb9471537bfb0_2014-06-23": {
+    "auc_dice": 4.573794741879349,
+    "auc_dmm": 5.0
+  },
+  "psma_348a4dbda705c573_2018-04-13": {
+    "auc_dice": 2.6095135677378973,
+    "auc_dmm": 4.002351097178684
+  },
+  "psma_35650dda11e850e6_2018-01-19": {
+    "auc_dice": 3.8618071426117258,
+    "auc_dmm": 4.575809563151335
+  },
+  "psma_36fc7d8bd1286adb_2022-07-02": {
+    "auc_dice": 4.277792695988851,
+    "auc_dmm": 3.9511365521818482
+  },
+  "psma_41260c3678449a2f_2019-05-03": {
+    "auc_dice": 0.0,
+    "auc_dmm": 0.0
+  },
+  "psma_41260c3678449a2f_2020-06-12": {
+    "auc_dice": 0.0,
+    "auc_dmm": 0.0
+  },
+  "psma_41260c3678449a2f_2020-10-10": {
+    "auc_dice": 0.09164293937579474,
+    "auc_dmm": 2.9999999999999996
+  },
+  "psma_438bb68482a3e054_2018-10-13": {
+    "auc_dice": 3.7667219682223703,
+    "auc_dmm": 3.8838709677419354
+  },
+  "psma_46fcda50b67c2523_2020-11-21": {
+    "auc_dice": 4.013930556634705,
+    "auc_dmm": 4.1465835135095706
+  },
+  "psma_46fcda50b67c2523_2021-03-06": {
+    "auc_dice": 4.16008930272899,
+    "auc_dmm": 3.7701226535701173
+  },
+  "psma_4aa52e14d0947256_2015-07-26": {
+    "auc_dice": 3.878538455462225,
+    "auc_dmm": 4.0903846153846155
+  },
+  "psma_4da96443cf212c5f_2022-05-14": {
+    "auc_dice": 3.893529969151229,
+    "auc_dmm": 3.992644513672551
+  },
+  "psma_4dee75d0657f3c47_2015-11-05": {
+    "auc_dice": 3.6564451414769987,
+    "auc_dmm": 3.9894512400403994
+  },
+  "psma_4fc4664327ba8d0b_2014-06-06": {
+    "auc_dice": 3.599886185184722,
+    "auc_dmm": 3.821095334685598
+  },
+  "psma_4fc4664327ba8d0b_2014-12-19": {
+    "auc_dice": 4.065515885937629,
+    "auc_dmm": 3.9376351512702294
+  },
+  "psma_505ebb983b71c700_2015-11-07": {
+    "auc_dice": 3.7968963911236813,
+    "auc_dmm": 2.686871931354104
+  },
+  "psma_5095b111f4d06a37_2017-02-03": {
+    "auc_dice": 4.590867745745811,
+    "auc_dmm": 5.0
+  },
+  "psma_561766bb23d62cf8_2019-08-09": {
+    "auc_dice": 3.5330870350646877,
+    "auc_dmm": 4.1770114942528735
+  },
+  "psma_575634d308f78dba_2015-12-20": {
+    "auc_dice": 2.208161992377351,
+    "auc_dmm": 2.5
+  },
+  "psma_576326cfba8460b8_2016-02-12": {
+    "auc_dice": 4.353866173693289,
+    "auc_dmm": 2.5
+  },
+  "psma_57a5841a095d55d1_2018-06-30": {
+    "auc_dice": 4.1734173372635786,
+    "auc_dmm": 4.4
+  },
+  "psma_5b644577e75785bc_2018-08-10": {
+    "auc_dice": 3.814024773032397,
+    "auc_dmm": 4.0239625949737
+  },
+  "psma_614aab262dcced0a_2015-10-16": {
+    "auc_dice": 1.7383153149961525,
+    "auc_dmm": 2.9222222222222225
+  },
+  "psma_620ec005ccb1430d_2015-02-05": {
+    "auc_dice": 4.083785437195206,
+    "auc_dmm": 5.0
+  },
+  "psma_64a9ae45dc1a48f1_2019-04-27": {
+    "auc_dice": 4.083906116279569,
+    "auc_dmm": 4.150630082562543
+  },
+  "psma_68c545128cd7d7a0_2019-05-18": {
+    "auc_dice": 2.3877785209605333,
+    "auc_dmm": 2.7142857142857144
+  },
+  "psma_6a3cdd0e7ed83b6c_2014-10-18": {
+    "auc_dice": 1.3343476009804236,
+    "auc_dmm": 1.7000000000000002
+  },
+  "psma_6d5c002d629eb131_2022-06-04": {
+    "auc_dice": 4.020482701848089,
+    "auc_dmm": 4.134772370486656
+  },
+  "psma_75b021ca6b8b39a0_2015-01-04": {
+    "auc_dice": 3.4448565437476835,
+    "auc_dmm": 4.5
+  },
+  "psma_771c8dc6051db4d7_2017-07-01": {
+    "auc_dice": 2.198857347699825,
+    "auc_dmm": 2.0
+  },
+  "psma_7731a871ce8b4642_2014-11-27": {
+    "auc_dice": 3.827081271614237,
+    "auc_dmm": 4.083129584352078
+  },
+  "psma_790ee2c577d4ceed_2020-11-07": {
+    "auc_dice": 4.143119315184837,
+    "auc_dmm": 3.9179104477611943
+  },
+  "psma_790ee2c577d4ceed_2021-02-15": {
+    "auc_dice": 3.919418586206662,
+    "auc_dmm": 2.9912023460410557
+  },
+  "psma_798b3279d6980a3b_2019-03-04": {
+    "auc_dice": 1.2805879346519036,
+    "auc_dmm": 2.738095238095238
+  },
+  "psma_7a522636008cf840_2020-12-18": {
+    "auc_dice": 4.045170975471249,
+    "auc_dmm": 3.993055555555556
+  },
+  "psma_7ee9adc7b31f780e_2019-08-09": {
+    "auc_dice": 3.2919930433533042,
+    "auc_dmm": 3.6666666666666665
+  },
+  "psma_80d66794f885f503_2019-05-11": {
+    "auc_dice": 4.0804193848429815,
+    "auc_dmm": 4.1967841179543734
+  },
+  "psma_8e7619b9167225fb_2020-09-28": {
+    "auc_dice": 3.0783254294525655,
+    "auc_dmm": 3.333333333333333
+  },
+  "psma_8effd73b76ee3191_2016-09-24": {
+    "auc_dice": 3.7081401625669956,
+    "auc_dmm": 2.6664578111946535
+  },
+  "psma_8effd73b76ee3191_2017-01-28": {
+    "auc_dice": 3.192210599198344,
+    "auc_dmm": 2.5
+  },
+  "psma_8f09d57384f77ce6_2017-07-31": {
+    "auc_dice": 3.3325984639910664,
+    "auc_dmm": 4.300000000000001
+  },
+  "psma_8fcd87e9f20d00b0_2018-10-13": {
+    "auc_dice": 3.7727713012697133,
+    "auc_dmm": 4.07051282051282
+  },
+  "psma_9a8d486e8ddd0427_2021-07-16": {
+    "auc_dice": 4.2987906735858745,
+    "auc_dmm": 3.699186991869918
+  },
+  "psma_a5454c6c5eda4112_2021-03-06": {
+    "auc_dice": 3.722021421072355,
+    "auc_dmm": 4.090909090909091
+  },
+  "psma_a56129204a801f02_2020-03-21": {
+    "auc_dice": 2.1470554480517587,
+    "auc_dmm": 2.4293870439540095
+  },
+  "psma_a63d490ca591ed15_2019-02-09": {
+    "auc_dice": 2.579177004272179,
+    "auc_dmm": 3.75
+  },
+  "psma_a6509098ad09ada5_2016-05-28": {
+    "auc_dice": 3.345434922462382,
+    "auc_dmm": 3.576170257112971
+  },
+  "psma_af881eca29658895_2020-01-18": {
+    "auc_dice": 3.4811636882055557,
+    "auc_dmm": 3.8270676691729317
+  },
+  "psma_af881eca29658895_2020-05-09": {
+    "auc_dice": 3.5238213675750027,
+    "auc_dmm": 4.230769230769231
+  },
+  "psma_b165b9d5698b0532_2020-11-28": {
+    "auc_dice": 4.243925093072672,
+    "auc_dmm": 4.523809523809524
+  },
+  "psma_b487a97686e64dbf_2019-07-08": {
+    "auc_dice": 3.046535921213745,
+    "auc_dmm": 3.1841164513802376
+  },
+  "psma_b487a97686e64dbf_2019-11-18": {
+    "auc_dice": 2.472933114417485,
+    "auc_dmm": 1.7316097977562983
+  },
+  "psma_b5a4134e681683c0_2018-10-05": {
+    "auc_dice": 3.855711702685652,
+    "auc_dmm": 4.295495495495496
+  },
+  "psma_b5e009b02fb0a848_2020-11-16": {
+    "auc_dice": 3.8949786411765768,
+    "auc_dmm": 3.3333656832298137
+  },
+  "psma_b8b992413f5d80c3_2020-05-15": {
+    "auc_dice": 1.360570409686903,
+    "auc_dmm": 3.666666666666666
+  },
+  "psma_ba08a6110368d572_2017-07-14": {
+    "auc_dice": 3.7699284335850467,
+    "auc_dmm": 3.7639295922428455
+  },
+  "psma_ba5034e13e4c31f5_2019-10-14": {
+    "auc_dice": 3.9934659192375532,
+    "auc_dmm": 3.6652691968225946
+  },
+  "psma_bbbe1ae9a074871b_2014-06-27": {
+    "auc_dice": 2.0489405003770647,
+    "auc_dmm": 1.5333333333333334
+  },
+  "psma_bc0699ac4dcbadee_2017-11-05": {
+    "auc_dice": 4.117909187370001,
+    "auc_dmm": 4.355555555555555
+  },
+  "psma_bc63defabeea583e_2016-11-27": {
+    "auc_dice": 4.025766500966624,
+    "auc_dmm": 4.134916175540239
+  },
+  "psma_bc63defabeea583e_2017-04-22": {
+    "auc_dice": 3.1502742497874543,
+    "auc_dmm": 3.6576488491938166
+  },
+  "psma_bc70d4dbddba497e_2020-09-25": {
+    "auc_dice": 4.276675161431786,
+    "auc_dmm": 3.9378238341968914
+  },
+  "psma_c265ec063df5602b_2019-12-27": {
+    "auc_dice": 1.1496151896157938,
+    "auc_dmm": 1.2218253968253967
+  },
+  "psma_c408e60627628585_2022-04-09": {
+    "auc_dice": 3.940710518939827,
+    "auc_dmm": 4.118595379381573
+  },
+  "psma_c6c8bf45106bd40a_2019-07-08": {
+    "auc_dice": 0.2255711687776707,
+    "auc_dmm": 1.25
+  },
+  "psma_c81bde6455d07a32_2020-06-22": {
+    "auc_dice": 3.9002732738431662,
+    "auc_dmm": 3.6364676275451844
+  },
+  "psma_c878220db97c05e1_2020-02-08": {
+    "auc_dice": 4.092377434522031,
+    "auc_dmm": 4.048261125847333
+  },
+  "psma_d0f877ac02b84ee6_2014-10-30": {
+    "auc_dice": 3.489674718581386,
+    "auc_dmm": 3.333333333333333
+  },
+  "psma_d3e72b0003097756_2018-09-24": {
+    "auc_dice": 3.5787874549130505,
+    "auc_dmm": 3.588850174216028
+  },
+  "psma_d44c406a6988dbd6_2018-07-13": {
+    "auc_dice": 0.15409243512252374,
+    "auc_dmm": 2.0
+  },
+  "psma_d466e2f1c0351c67_2019-02-22": {
+    "auc_dice": 3.8932103788153842,
+    "auc_dmm": 4.190476190476191
+  },
+  "psma_d4a0f545789b1bbb_2016-11-26": {
+    "auc_dice": 0.5917792049345099,
+    "auc_dmm": 1.6666666666666665
+  },
+  "psma_d4b471bab61342ff_2020-09-28": {
+    "auc_dice": 4.015233110951096,
+    "auc_dmm": 3.291997345719974
+  },
+  "psma_daf98725797ce51a_2016-07-29": {
+    "auc_dice": 0.3092230774516147,
+    "auc_dmm": 3.333333333333333
+  },
+  "psma_dc798b834a9962b6_2019-03-09": {
+    "auc_dice": 2.3967676335586003,
+    "auc_dmm": 3.2487111811750844
+  },
+  "psma_ddb74fb0f8a8478e_2015-08-07": {
+    "auc_dice": 1.8072174349872587,
+    "auc_dmm": 2.1777777777777776
+  },
+  "psma_ddd1dd20149915fb_2019-10-28": {
+    "auc_dice": 4.249301961112136,
+    "auc_dmm": 4.090909090909091
+  },
+  "psma_de1f4300eda3bef3_2017-04-23": {
+    "auc_dice": 4.046830148034967,
+    "auc_dmm": 4.583333333333333
+  },
+  "psma_dee1112c5d1380f1_2019-02-25": {
+    "auc_dice": 3.493986814974394,
+    "auc_dmm": 4.109650793650793
+  },
+  "psma_e1eef1b5e130ded8_2016-07-09": {
+    "auc_dice": 2.6032664973730806,
+    "auc_dmm": 3.811480756686236
+  },
+  "psma_e21d5b67b48f750d_2014-10-13": {
+    "auc_dice": 1.764447556884568,
+    "auc_dmm": 1.8666666666666667
+  },
+  "psma_e3d0168f7e45cef4_2020-04-27": {
+    "auc_dice": 1.9559595972755939,
+    "auc_dmm": 3.6999999999999993
+  },
+  "psma_ec55aac3ff6bec15_2016-02-28": {
+    "auc_dice": 2.777714698143871,
+    "auc_dmm": 3.333333333333333
+  },
+  "psma_ec55aac3ff6bec15_2016-11-17": {
+    "auc_dice": 3.2092883534077075,
+    "auc_dmm": 2.967741935483871
+  },
+  "psma_ed407d8135a958c6_2017-12-15": {
+    "auc_dice": 2.4813885852878688,
+    "auc_dmm": 4.5
+  },
+  "psma_ee0d631fa63961f2_2016-12-16": {
+    "auc_dice": 3.088108028440351,
+    "auc_dmm": 3.333333333333333
+  },
+  "psma_f21dfd4b31d6d5f2_2017-01-07": {
+    "auc_dice": 0.7954545454545454,
+    "auc_dmm": 0.75
+  },
+  "psma_f304b05dd35252f1_2019-05-18": {
+    "auc_dice": 3.553994015943569,
+    "auc_dmm": 4.294614758545849
+  },
+  "psma_f8dd1ff555c3821f_2017-09-15": {
+    "auc_dice": 4.195394833155894,
+    "auc_dmm": 5.0
+  },
+  "psma_f954cb7aa70b9dc2_2020-07-18": {
+    "auc_dice": 4.22491355233798,
+    "auc_dmm": 4.567901234567901
+  },
+  "psma_faa4c90c3d2d53a3_2019-08-10": {
+    "auc_dice": 2.165094077267671,
+    "auc_dmm": 3.126373626373627
+  },
+  "psma_fc70ab1a8b6e9761_2018-07-09": {
+    "auc_dice": 3.659067031731508,
+    "auc_dmm": 4.34715571241442
+  },
+  "psma_fcae072067609bd2_2014-07-26": {
+    "auc_dice": 3.395522871648265,
+    "auc_dmm": 4.833333333333333
+  },
+  "psma_fd142797eb926383_2018-09-15": {
+    "auc_dice": 3.1389460904864395,
+    "auc_dmm": 3.8254733962128302
+  },
+  "psma_ffcaa75377465b37_2018-03-04": {
+    "auc_dice": 4.01359600967627,
+    "auc_dmm": 2.962962962962963
+  }
+}
